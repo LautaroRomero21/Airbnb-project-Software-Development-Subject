@@ -1,0 +1,132 @@
+.historialContainer {
+    padding: 4rem 2rem;
+    color: var(--foreground);
+    min-height: 100vh;
+}
+
+.tituloHistorial {
+    font-size: 2rem;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 2rem;
+    margin-top: 3rem;
+    text-align: center;
+}
+
+.estadoCargando,
+.estadoVacio {
+    text-align: center;
+    margin-top: 3rem;
+    font-size: 1.1rem;
+}
+
+.gridReservas {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+
+
+.cardReserva {
+    background-color: var(--background);
+    border: 1px solid var(--accent);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cardReserva:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.imagen {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.infoReserva {
+    padding: 1rem;
+}
+
+.infoReserva h2 {
+    font-size: 1.25rem;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 0.5rem;
+    color: var(--foreground);
+}
+
+.estado {
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.estadoPendiente {
+    color: #d97706;
+}
+
+.estadoConfirmada {
+    color: var(--accent);
+}
+
+.estadoCancelada {
+    color: #dc2626;
+}
+
+.fechas,
+.detalle,
+.check,
+.creada {
+    font-size: 0.9rem;
+    margin-bottom: 0.3rem;
+    color: var(--foreground);
+}
+
+.caracteristicas {
+    margin-top: 0.75rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+
+.tag {
+    background-color: var(--accent);
+    color: white;
+    font-size: 0.75rem;
+    padding: 0.3rem 0.6rem;
+    border-radius: 9999px;
+    text-transform: lowercase;
+}
+
+.paginacion {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.paginacion button {
+    background-color: var(--accent);
+    color: white;
+    font-weight: bold;
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.paginacion button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.paginacion span {
+    font-size: 1rem;
+    font-family: 'Playfair Display', serif;
+}

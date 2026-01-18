@@ -1,0 +1,22 @@
+[
+    {
+        "value": "USD",
+        "label": "Dólares (USD)",
+        "simbolo": "U$D"
+    },
+    {
+        "value": "REAL",
+        "label": "Reales (BRL)",
+        "simbolo": "R$"
+    },
+    {
+        "value": "EURO",
+        "label": "Euros (EUR)",
+        "simbolo": "€"
+    },
+    {
+        "value": "PESO_ARG",
+        "label": "Pesos (ARS)",
+        "simbolo": "$"
+    }
+]

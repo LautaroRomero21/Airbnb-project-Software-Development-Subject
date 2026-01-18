@@ -1,0 +1,49 @@
+{
+    "paises": [
+        "Argentina",
+        "Brasil",
+        "Estados Unidos",
+        "España"
+    ],
+    "ciudades": {
+        "Argentina": [
+            "Buenos Aires",
+            "Mendoza",
+            "Córdoba",
+            "Bariloche"
+        ],
+        "Brasil": [
+            "São Paulo",
+            "Río de Janeiro",
+            "Brasilia",
+            "Recife"
+        ],
+        "Estados Unidos": [
+            "Nueva York",
+            "Los Ángeles",
+            "Miami"
+        ],
+        "España": [
+            "Barcelona",
+            "Madrid"
+        ]
+    },
+    "monedas": [
+        {
+            "label": "$ Peso Argentino",
+            "value": "PESO_ARG"
+        },
+        {
+            "label": "U$S Dólar",
+            "value": "USD"
+        },
+        {
+            "label": "R$ Real Brasileño",
+            "value": "REAL"
+        },
+        {
+            "label": "€ Euro",
+            "value": "EURO"
+        }
+    ]
+}

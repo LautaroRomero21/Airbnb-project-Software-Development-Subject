@@ -1,0 +1,110 @@
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 2rem 3rem;
+    min-height: 80px;
+    z-index: 30;
+    background: transparent;
+    color: var(--foreground);
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 2.2rem;
+    color: var(--foreground);
+}
+
+.navLinks {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.navLinks a {
+    margin: 0 0.5rem;
+    color: var(--foreground);
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navLinks a:hover {
+    color: #ffcccb;
+}
+
+.menuToggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--foreground);
+}
+
+.navClaro {
+    color: white;
+}
+
+.textoClaro {
+    color: white !important;
+}
+
+.navClaro .navLinks a {
+    color: white;
+}
+
+.navClaro .navLinks a:hover {
+    color: #ffcccb !important;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .nav {
+        padding: 1rem 2rem;
+    }
+
+    .navLinks {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: rgba(0, 0, 0, 0.85);
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+        padding: 1rem 0;
+        display: flex;
+        transform: translateY(-20px);
+        opacity: 0;
+        pointer-events: none;
+        transition: all 0.3s ease-in-out;
+    }
+
+    .showMenu {
+        transform: translateY(0);
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .navLinks a {
+        color: white;
+        text-align: center;
+        font-size: 1.1rem;
+    }
+
+    .navLinks button {
+        width: auto;
+        padding: 0.5rem 1.5rem;
+        font-size: 1rem;
+    }
+
+    .menuToggle {
+        display: block;
+    }
+}

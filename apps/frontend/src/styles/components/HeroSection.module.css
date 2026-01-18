@@ -1,0 +1,62 @@
+.hero {
+    position: relative;
+    background-image: url('/images/hotel-room-in-new-york.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    color: white;
+}
+
+.overlay {
+    background-color: rgba(0, 0, 0, 0.5);
+    height: 100%;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.heroContent {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.heroTitle {
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.heroSubtitle {
+    margin-top: 1rem;
+    font-size: 1.5rem;
+}
+
+.exploreBtn {
+    margin-top: 2rem;
+    margin-bottom: 6rem;
+    padding: 1rem 2rem;
+    background-color: orange;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.exploreBtn:hover {
+    background-color: #ff9900;
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(255, 165, 0, 0.4);
+}
+
+.logoHeroImg {
+    margin: 0 auto;
+    display: block;
+    max-width: 100%;
+    height: auto;
+}

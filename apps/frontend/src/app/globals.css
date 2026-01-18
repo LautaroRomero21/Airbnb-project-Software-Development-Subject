@@ -1,0 +1,179 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #000000;
+  --accent: #C5A880;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-serif: var(--font-playfair);
+}
+
+body {
+  background-color: var(--background);
+  background-image: url('/images/white-fondo.jpg');
+  background-repeat: repeat;
+  background-position: center;
+  background-size: cover;
+  color: var(--foreground);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #1a1a1a;
+    --foreground: #ffffff;
+  }
+
+  body {
+    background-color: var(--background);
+    background-image: url('/images/ddf6.jpg');
+    background-repeat: repeat;
+    background-position: center;
+    background-size: cover;
+  }
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+a {
+  font-family: 'Playfair Display', serif;
+}
+
+button {
+  background-color: var(--accent);
+  color: var(--background);
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: background-color 0.3s ease;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+button:hover {
+  background-color: #b4976e;
+  cursor: pointer;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.custom-confirm-modal .ant-modal-content {
+  background-color: var(--background);
+  color: var(--foreground);
+  border: 1px solid var(--accent);
+  border-radius: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.custom-confirm-modal .ant-modal-header {
+  background-color: var(--background);
+  border-bottom: none;
+}
+
+.custom-confirm-modal .ant-modal-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+.custom-confirm-modal .ant-modal-footer button {
+  border-radius: 0;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.custom-confirm-modal .ant-btn-primary {
+  background-color: var(--accent) !important;
+  border: none !important;
+  color: var(--background) !important;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.custom-confirm-modal .ant-btn-primary:hover {
+  background-color: #b4976e !important;
+  color: var(--background) !important;
+}
+
+.custom-confirm-modal .ant-btn-default {
+  background-color: #1f1f1f !important;
+  color: white !important;
+  border: none !important;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.custom-confirm-modal .ant-btn-default:hover {
+  background-color: #333 !important;
+  color: white !important;
+}
+
+.custom-confirm-modal .ant-modal-close {
+  color: var(--foreground);
+  transition: color 0.2s ease;
+}
+
+.custom-confirm-modal .ant-modal-close:hover {
+  color: var(--accent);
+}
+
+.toast-custom {
+  background-color: var(--background);
+  color: var(--foreground);
+  border: 1px solid var(--accent);
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 1.3rem;
+  padding: 1.5rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  max-width: 800px;
+  min-width: 500px;
+}
+
+.toast-custom .Toastify__toast-icon {
+  margin-right: 0.75rem;
+
+  svg {
+    fill: var(--accent);
+  }
+}
+
+.toast-custom .Toastify__toast-body {
+  font-weight: 500;
+}
+
+.toast-custom .Toastify__progress-bar {
+  background: var(--accent);
+  height: 4px;
+  border-radius: 0;
+}
+
+.toast-custom {
+  background-color: var(--background);
+  color: var(--foreground);
+  border: 1px solid var(--accent);
+  border-radius: 0;
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 0.95rem;
+  padding: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}

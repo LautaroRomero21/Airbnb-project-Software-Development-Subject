@@ -1,0 +1,121 @@
+.container {
+    background-color: var(--background);
+    font-family: sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 20px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.nav a {
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.mainImageWrapper {
+    position: relative;
+    width: 800px;
+    height: 500px;
+    overflow: hidden;
+}
+
+.mainImage {
+    object-fit: cover;
+}
+
+.main {
+    display: flex;
+    padding: 6.2rem 6.2rem;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.title {
+    width: 100%;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.gallery {
+    flex: 1;
+}
+
+.mainImage {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.thumbnails {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.thumbnails img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.info {
+    flex: 1;
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.descripcion,
+.servicios {
+    flex: 1;
+}
+
+.servicios ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar {
+    background: #603816;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    min-width: 250px;
+}
+
+.sidebar h3 {
+    margin-top: 0;
+}
+
+.sidebar form {
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar input,
+.sidebar select {
+    margin-bottom: 10px;
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+}
+
+.buscarBtn {
+    background: #f8a541;
+    border: none;
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}

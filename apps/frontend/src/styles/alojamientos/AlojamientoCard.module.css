@@ -1,0 +1,241 @@
+.card {
+    display: flex;
+    background-color: var(--background);
+    color: var(--foreground);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+    margin-bottom: 2rem;
+    border-radius: 0;
+    overflow: hidden;
+    max-width: 100%;
+    position: relative;
+    overflow: visible;
+}
+
+.imagenWrapper {
+    position: relative;
+    width: 60%;
+    min-width: 300px;
+    overflow: visible;
+}
+
+.imagen {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.flechaCircular {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: black;
+    border: 4px solid white;
+    color: white;
+    border-radius: 9999px;
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-family: 'Playfair Display', serif;
+    cursor: pointer;
+    z-index: 10;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.flechaCircular:hover {
+    background-color: var(--accent);
+    color: var(--background);
+}
+
+.izq {
+    left: -35px;
+}
+
+.der {
+    right: -35px;
+}
+
+.contenido {
+    flex: 1;
+    padding: 2rem;
+    padding-left: 2.6rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.titulo {
+    font-size: 2rem;
+    font-family: 'Playfair Display', serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.descripcion {
+    font-size: 1rem;
+    line-height: 1.6;
+    max-width: 600px;
+}
+
+.learnMore {
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: var(--foreground);
+    border-bottom: 1px solid var(--foreground);
+    width: fit-content;
+    padding-bottom: 0.2rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: color 0.2s ease;
+}
+
+.learnMore:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+}
+
+.capacidad {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.caracteristicas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    font-size: 0.95rem;
+    color: black;
+}
+
+.icono {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: #f1f1f1;
+    padding: 0.3rem 0.7rem;
+    border-radius: 9999px;
+}
+
+.precio {
+    margin-top: 1.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--accent);
+    font-family: 'Playfair Display', serif;
+}
+
+.precioValor {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-left: 0.5rem;
+    font-family: 'Playfair Display', serif;
+}
+
+.porNoche {
+    font-size: 0.9rem;
+    font-weight: normal;
+    color: var(--foreground);
+    margin-left: 0.4rem;
+}
+
+.boton {
+    margin-top: 1rem;
+    font-size: 0.95rem;
+    padding: 0.75rem 2rem;
+    background-color: var(--accent);
+    color: var(--background);
+    border: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    align-self: flex-start;
+}
+
+.boton:hover {
+    background-color: #b4976e;
+}
+
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .card {
+        flex-direction: column;
+    }
+
+    .imagenWrapper {
+        width: 100%;
+        min-width: auto;
+    }
+
+    .contenido {
+        padding: 1.5rem;
+    }
+
+    .flechaCircular {
+        width: 56px;
+        height: 56px;
+        font-size: 1.2rem;
+        left: -28px;
+        right: -28px;
+    }
+}
+
+.reverse {
+    flex-direction: row-reverse;
+}
+
+.reverse .contenido {
+    padding-left: 2rem;
+    padding-right: 2.6rem;
+}
+
+
+@media (max-width: 640px) {
+    .card {
+        margin-bottom: 1.5rem;
+    }
+
+    .imagenWrapper {
+        overflow: hidden;
+    }
+
+    .flechaCircular {
+        display: none;
+    }
+
+    .contenido {
+        padding: 1rem;
+        gap: 0.75rem;
+    }
+
+    .titulo {
+        font-size: 1.5rem;
+    }
+
+    .descripcion {
+        font-size: 0.9rem;
+    }
+
+    .precio {
+        font-size: 1.1rem;
+    }
+
+    .precioValor {
+        font-size: 1.4rem;
+    }
+
+    .boton {
+        padding: 0.6rem 1.5rem;
+        font-size: 0.85rem;
+    }
+}
